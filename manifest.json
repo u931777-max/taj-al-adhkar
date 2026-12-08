@@ -1,0 +1,14 @@
+
+{
+  "name": "تاج الأذكار",
+  "short_name": "تاج الأذكار",
+  "description": "أذكار اليوم، زهرة لكل ذكر",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff0f3",
+  "theme_color": "#f8dce8"
+}
